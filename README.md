@@ -47,5 +47,4 @@ If you repeat the MCP or A2A calls, keep the researched vs first-hand label and 
 
 ---
 
-<p><img src="https://estanoir.org/images/hmv-logo.png" alt="HMV" height="22" /> — <em>um projeto HMV</em>
-</
+<p><img src="https://estanoir.org/images/hmv-logo.png" alt="HMV" height="22" /> — <em>um projeto HMV</em></p>
