@@ -43,3 +43,8 @@ Trip data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit «E
 19 trips are already published on the agents site (1 first-hand, 18 researched). A 11 November 2026 working draft raises five destination-level itineraries to the same quality grid (dated official sources, researched/lived label, no-car / children / reduced-mobility / plan B). Those files will be added here once they are published on the sites.
 
 If you repeat the MCP or A2A calls, keep the researched vs first-hand label and the source dates when you cite a plan.
+
+
+---
+
+<p><img src="https://estanoir.org/images/hmv-logo.png" alt="HMV" height="22" /> — <em>um projeto HMV
